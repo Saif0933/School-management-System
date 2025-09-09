@@ -1,0 +1,34 @@
+// src/constants.ts
+export var HTTP_STATUS;
+(function (HTTP_STATUS) {
+    HTTP_STATUS[HTTP_STATUS["OK"] = 200] = "OK";
+    HTTP_STATUS[HTTP_STATUS["CREATED"] = 201] = "CREATED";
+    HTTP_STATUS[HTTP_STATUS["BAD_REQUEST"] = 400] = "BAD_REQUEST";
+    HTTP_STATUS[HTTP_STATUS["UNAUTHORIZED"] = 401] = "UNAUTHORIZED";
+    HTTP_STATUS[HTTP_STATUS["FORBIDDEN"] = 403] = "FORBIDDEN";
+    HTTP_STATUS[HTTP_STATUS["NOT_FOUND"] = 404] = "NOT_FOUND";
+    HTTP_STATUS[HTTP_STATUS["CONFLICT"] = 409] = "CONFLICT";
+    HTTP_STATUS[HTTP_STATUS["SERVER_ERROR"] = 500] = "SERVER_ERROR";
+})(HTTP_STATUS || (HTTP_STATUS = {}));
+export var USER_ROLES;
+(function (USER_ROLES) {
+    USER_ROLES["ADMIN"] = "admin";
+    USER_ROLES["TEACHER"] = "teacher";
+    USER_ROLES["STUDENT"] = "student";
+})(USER_ROLES || (USER_ROLES = {}));
+export var FEE_STATUS;
+(function (FEE_STATUS) {
+    FEE_STATUS["PAID"] = "Paid";
+    FEE_STATUS["DUE"] = "Due";
+})(FEE_STATUS || (FEE_STATUS = {}));
+export var ATTENDANCE_STATUS;
+(function (ATTENDANCE_STATUS) {
+    ATTENDANCE_STATUS["PRESENT"] = "Present";
+    ATTENDANCE_STATUS["ABSENT"] = "Absent";
+})(ATTENDANCE_STATUS || (ATTENDANCE_STATUS = {}));
+export var SALARY_STATUS;
+(function (SALARY_STATUS) {
+    SALARY_STATUS["PAID"] = "Paid";
+    SALARY_STATUS["DUE"] = "Due";
+})(SALARY_STATUS || (SALARY_STATUS = {}));
+//# sourceMappingURL=constants.js.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"error.middlewares.d.ts","sourceRoot":"","sources":["../../src/middlewares/error.middlewares.ts"],"names":[],"mappings":"AAEA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAI/D,QAAA,MAAM,kBAAkB,GACtB,KAAK,GAAG,EACR,KAAK,OAAO,EACZ,KAAK,QAAQ,EACb,OAAO,YAAY,KAClB,IAqBF,CAAC;AAEF,eAAe,kBAAkB,CAAC"}
